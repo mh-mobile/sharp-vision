@@ -1,0 +1,326 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16492635FCD4C3BFEC454693 /* ImageLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14D3183E56E1D184EA889280 /* ImageLink.swift */; };
+		22ABC094875FAAF342CBB7B9 /* SharpVisionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66BE9E56AD26A78D135CA240 /* SharpVisionApp.swift */; };
+		4221B91ED41DCEDAEC7D1C14 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E0D9B1572569313F353A53F /* AppModel.swift */; };
+		7377A909254615A49A0A5724 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8834293B7C01E8B82C8E58 /* BrowserView.swift */; };
+		8AC0D97A76A7FCA1FE583D67 /* Splat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87BB507E137DEFE8E0372062 /* Splat.swift */; };
+		ABEEC657D26893D2A1E2675C /* SharpPredictor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62609DE630A7351F499F90B8 /* SharpPredictor.swift */; };
+		B118CEF64B8471DEAC10DE16 /* SplatImmersiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBA9DB90A94B67072B6DEBC3 /* SplatImmersiveView.swift */; };
+		C30E645D42572F842E8BDCE0 /* BrowserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7F17317C80893B32C3F3CC8 /* BrowserModel.swift */; };
+		D465F62A1E2248B44016F47A /* ModelDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC49C9233747F110D405915 /* ModelDownloader.swift */; };
+		F51BD7C0D9D66A395EF60826 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1846EA7C3FCEA8BD338596 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A1846EA7C3FCEA8BD338596 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		14D3183E56E1D184EA889280 /* ImageLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLink.swift; sourceTree = "<group>"; };
+		3E0D9B1572569313F353A53F /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		4EDA2D8A8E87B15630EE0E51 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		62609DE630A7351F499F90B8 /* SharpPredictor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharpPredictor.swift; sourceTree = "<group>"; };
+		66BE9E56AD26A78D135CA240 /* SharpVisionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharpVisionApp.swift; sourceTree = "<group>"; };
+		87BB507E137DEFE8E0372062 /* Splat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Splat.swift; sourceTree = "<group>"; };
+		9C20E256BCC3708B370B4991 /* SharpVision.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SharpVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB8834293B7C01E8B82C8E58 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
+		BAC49C9233747F110D405915 /* ModelDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelDownloader.swift; sourceTree = "<group>"; };
+		BBA9DB90A94B67072B6DEBC3 /* SplatImmersiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplatImmersiveView.swift; sourceTree = "<group>"; };
+		D7F17317C80893B32C3F3CC8 /* BrowserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		70DF9B1BBFECEE4C4763F0D1 /* SharpVision */ = {
+			isa = PBXGroup;
+			children = (
+				3E0D9B1572569313F353A53F /* AppModel.swift */,
+				D7F17317C80893B32C3F3CC8 /* BrowserModel.swift */,
+				AB8834293B7C01E8B82C8E58 /* BrowserView.swift */,
+				0A1846EA7C3FCEA8BD338596 /* ContentView.swift */,
+				14D3183E56E1D184EA889280 /* ImageLink.swift */,
+				4EDA2D8A8E87B15630EE0E51 /* Info.plist */,
+				BAC49C9233747F110D405915 /* ModelDownloader.swift */,
+				62609DE630A7351F499F90B8 /* SharpPredictor.swift */,
+				66BE9E56AD26A78D135CA240 /* SharpVisionApp.swift */,
+				87BB507E137DEFE8E0372062 /* Splat.swift */,
+				BBA9DB90A94B67072B6DEBC3 /* SplatImmersiveView.swift */,
+			);
+			path = SharpVision;
+			sourceTree = "<group>";
+		};
+		A6A15DEC2E6289B1C20E7F21 = {
+			isa = PBXGroup;
+			children = (
+				70DF9B1BBFECEE4C4763F0D1 /* SharpVision */,
+				E2CEF87D889904667C280E27 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E2CEF87D889904667C280E27 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C20E256BCC3708B370B4991 /* SharpVision.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		30D44E59E378498EC1CF2887 /* SharpVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD7A4F3A5932B00E80B4D87A /* Build configuration list for PBXNativeTarget "SharpVision" */;
+			buildPhases = (
+				4B5D5343A611134224AB0F6C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SharpVision;
+			packageProductDependencies = (
+			);
+			productName = SharpVision;
+			productReference = 9C20E256BCC3708B370B4991 /* SharpVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		19B56F25A06388870B858CA7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 2D73BEF86B69CE4C4F367693 /* Build configuration list for PBXProject "SharpVision" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A6A15DEC2E6289B1C20E7F21;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30D44E59E378498EC1CF2887 /* SharpVision */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B5D5343A611134224AB0F6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4221B91ED41DCEDAEC7D1C14 /* AppModel.swift in Sources */,
+				C30E645D42572F842E8BDCE0 /* BrowserModel.swift in Sources */,
+				7377A909254615A49A0A5724 /* BrowserView.swift in Sources */,
+				F51BD7C0D9D66A395EF60826 /* ContentView.swift in Sources */,
+				16492635FCD4C3BFEC454693 /* ImageLink.swift in Sources */,
+				D465F62A1E2248B44016F47A /* ModelDownloader.swift in Sources */,
+				ABEEC657D26893D2A1E2675C /* SharpPredictor.swift in Sources */,
+				22ABC094875FAAF342CBB7B9 /* SharpVisionApp.swift in Sources */,
+				8AC0D97A76A7FCA1FE583D67 /* Splat.swift in Sources */,
+				B118CEF64B8471DEAC10DE16 /* SplatImmersiveView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		06F7E8764E319B2E2C92C47A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		84DF0A8DD1EECC6393CF02D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SharpVision/Info.plist;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Mac上のSHARPサーバーに画像を送信して3DGSを生成します。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MODEL_BASE_URL = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SharpVision;
+				SDKROOT = xros;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Release;
+		};
+		C0F923C1F8F2C9531F21430E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SharpVision/Info.plist;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Mac上のSHARPサーバーに画像を送信して3DGSを生成します。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MODEL_BASE_URL = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SharpVision;
+				SDKROOT = xros;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Debug;
+		};
+		E7288499215200C916E6E607 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D73BEF86B69CE4C4F367693 /* Build configuration list for PBXProject "SharpVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7288499215200C916E6E607 /* Debug */,
+				06F7E8764E319B2E2C92C47A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AD7A4F3A5932B00E80B4D87A /* Build configuration list for PBXNativeTarget "SharpVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0F923C1F8F2C9531F21430E /* Debug */,
+				84DF0A8DD1EECC6393CF02D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 19B56F25A06388870B858CA7 /* Project object */;
+}

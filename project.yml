@@ -1,0 +1,31 @@
+name: SharpVision
+options:
+  deploymentTarget:
+    visionOS: "27.0"
+targets:
+  SharpVision:
+    type: application
+    platform: visionOS
+    sources: [SharpVision]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.SharpVision
+      SWIFT_VERSION: "6.0"
+      # Splat conversion and pruning loop over ~1M Gaussians: unoptimized they take seconds per model.
+      SWIFT_OPTIMIZATION_LEVEL: "-O"
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_NSLocalNetworkUsageDescription: Mac上のSHARPサーバーに画像を送信して3DGSを生成します。
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      MODEL_BASE_URL: ""  # override at build time, e.g. MODEL_BASE_URL=http://<mac-ip>:8001
+    info:
+      path: SharpVision/Info.plist
+      properties:
+        SharpModelBaseURL: $(MODEL_BASE_URL)
+        # Generated .ply files are listed in the Files app under On My Apple Vision Pro > SharpVision.
+        UIFileSharingEnabled: true
+        NSHandsTrackingUsageDescription: 手のひらを上に向けたときに、手の上に操作メニューを出します。
+        LSSupportsOpeningDocumentsInPlace: true
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+          UIApplicationPreferredDefaultSceneSessionRole: UIWindowSceneSessionRoleApplication

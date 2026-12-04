@@ -1,0 +1,5 @@
+build/
+Sharp.mlpackage/
+xcuserdata/
+.DS_Store
+__pycache__/
