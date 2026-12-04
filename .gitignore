@@ -3,3 +3,4 @@ Sharp.mlpackage/
 xcuserdata/
 .DS_Store
 __pycache__/
+.venv/

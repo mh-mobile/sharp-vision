@@ -25,19 +25,23 @@ Learning Research Model License Agreement. Read both before using them.
 ## Requirements
 
 - Apple Vision Pro with visionOS 27, Xcode 27
-- A Mac with Python 3.10+ to convert the model (and, optionally, to run the generation server)
+- A Mac with Python 3.13 (the version SHARP recommends) to convert the model and, optionally, to run the generation
+  server
 
 ## Setup
 
-1. Install SHARP from Apple's repository:
+1. From this repository's folder, create a Python environment and install SHARP from Apple's repository, cloned next
+   to this one. SHARP's `requirements.txt` installs SHARP itself (`-e .`), so it has to run inside `ml-sharp`:
 
    ```
-   git clone https://github.com/apple/ml-sharp
-   pip install -r ml-sharp/requirements.txt && pip install -e ml-sharp
+   python3.13 -m venv .venv && source .venv/bin/activate
+   git clone https://github.com/apple/ml-sharp ../ml-sharp
+   (cd ../ml-sharp && pip install -r requirements.txt)
    pip install coremltools
    ```
 
-2. Convert SHARP to Core ML (downloads Apple's checkpoint on first run, writes `Sharp.mlpackage`, about 1.2GB):
+2. Convert SHARP to Core ML. It downloads Apple's checkpoint (2.8GB) on first run and writes `Sharp.mlpackage`
+   (about 1.2GB); on an M-series Mac it takes a few minutes and up to 24GB of memory:
 
    ```
    python tools/export_coreml.py
